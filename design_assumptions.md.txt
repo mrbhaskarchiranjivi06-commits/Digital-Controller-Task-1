@@ -1,0 +1,35 @@
+
+# DESIGN ASSUMPTIONS AND DECISIONS
+
+## 1. Input Assumptions
+
+- All input signals are binary (0 or 1).
+- Reset is interpreted as active-high.
+- Enable is interpreted as active-high.
+- Input A and Input B are binary data inputs.
+
+## 2. Design Decisions
+
+| No. | Decision | Reason |
+|---|---|---|
+| 1 | Combinational logic | No clock is specified |
+| 2 | Active-high reset | Based on supplied practice data |
+| 3 | Active-high enable | Based on supplied practice data |
+| 4 | AND operation for inputs | Both inputs must be HIGH |
+| 5 | NOT operation on reset | Output must be LOW when reset is HIGH |
+
+## 3. Boolean Expression
+
+Y = (~reset) & enable & input_a & input_b
+
+## 4. Limitations
+
+- Missing input handling is not specified.
+- Invalid input handling is not specified.
+- No clock-based operation is specified.
+- No physical hardware implementation is included.
+
+## 5. Conclusion
+
+The design decisions are based on the supplied
+data dictionary and practice dataset.
