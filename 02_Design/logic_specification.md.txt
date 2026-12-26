@@ -1,0 +1,70 @@
+
+# TASK 1 – LOGIC SPECIFICATION
+
+## Project Name
+Digital Controller (Simulated)
+
+## 1. Objective
+To analyze the supplied practice dataset and derive
+the Boolean logic for the digital controller.
+
+## 2. Input Signals
+
+| Signal | Description |
+|---|---|
+| reset | Reset control input |
+| enable | Enable control input |
+| input_a | First data input |
+| input_b | Second data input |
+
+## 3. Output Signal
+
+| Signal | Description |
+|---|---|
+| expected_output | Reference output from practice data |
+
+## 4. Data Analysis
+
+The supplied practice dataset contains 16 test cases.
+
+Observations:
+
+1. When reset = 1, output = 0 for all supplied cases.
+2. When enable = 0, output = 0.
+3. When input_a = 0, output = 0.
+4. When input_b = 0, output = 0.
+5. Output = 1 only when reset = 0,
+   enable = 1, input_a = 1 and input_b = 1.
+
+## 5. Boolean Expression
+
+Y = (~reset) & enable & input_a & input_b
+
+## 6. Logic Description
+
+The controller generates HIGH output only when:
+- Reset is LOW.
+- Enable is HIGH.
+- Input A is HIGH.
+- Input B is HIGH.
+
+For all other supplied binary combinations,
+the output remains LOW.
+
+## 7. Design Type
+
+Combinational Logic Circuit.
+
+## 8. Limitations
+
+- Only binary input combinations are specified.
+- Missing input behavior is not defined.
+- Invalid input behavior is not defined.
+- Clock-based operation is not specified.
+
+## 9. Conclusion
+
+The Boolean expression has been derived from
+the 16 supplied practice cases.
+The implementation will be verified through
+Verilog simulation.
